@@ -2,5 +2,8 @@
   "redirects": [
     { "source": "/testimonials.html", "destination": "/about.html", "permanent": false },
     { "source": "/testimonials", "destination": "/about.html", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/(.*)\\.vcf", "headers": [{ "key": "Content-Type", "value": "text/vcard; charset=utf-8" }] }
   ]
 }

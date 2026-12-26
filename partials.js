@@ -113,6 +113,7 @@ function renderFooter() {
           <ul>
             <li><a href="/about.html">About Octus</a></li>
             <li><a href="/contact.html">Contact</a></li>
+            <li><a href="/save-my-contact.html">Save my contact</a></li>
             <li><a href="https://calendly.com/octusfinancial/introduction" target="_blank" rel="noopener">Schedule now</a></li>
           </ul>
         </div>

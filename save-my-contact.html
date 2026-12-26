@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Save My Contact — Octus Estate</title>
+<meta name="description" content="Save Mia Smith of Octus Estate to your phone with one tap: phone, email and website in a single contact card."/>
+<link rel="canonical" href="https://octusestate.com/save-my-contact.html"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"/>
+<link rel="icon" type="image/png" href="assets/octus-mark.png">
+<style>
+  .save { padding: 64px 0 88px; }
+  .save-grid { max-width: 940px; margin: 0 auto; display: grid; grid-template-columns: minmax(0,320px) minmax(0,1fr); gap: 64px; align-items: center; }
+  .save-photo { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 15%; clip-path: inset(0 5% 0 0 round 14px); }
+  .save h1 { font-size: clamp(38px, 5vw, 58px); margin: 0 0 14px; }
+  .save .lead { margin-bottom: 26px; }
+  .save-details { list-style: none; margin: 0 0 28px; padding: 0; border-top: 1px solid var(--rule); }
+  .save-details li { padding: 12px 0; border-bottom: 1px solid var(--rule); color: var(--navy); overflow-wrap: anywhere; }
+  .save-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  .save-actions .btn { min-height: 56px; font-size: 17px; justify-content: center; }
+  .save-how { margin: 22px 0 0; font-size: 16px; }
+  .save-qr { display: flex; align-items: center; gap: 18px; margin-top: 28px; }
+  .save-qr img { width: 132px; height: 132px; border: 1px solid var(--rule); }
+  .save-qr p { margin: 0; font-size: 16px; max-width: 26ch; }
+  .save a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  @media (max-width: 800px) {
+    .save { padding: 32px 0 64px; }
+    .save-grid { grid-template-columns: minmax(0,1fr); gap: 28px; }
+    .save-photo { width: 200px; margin: 0 auto; }
+    .save-actions .btn { width: 100%; }
+    .save-qr { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<section class="save">
+  <div class="container">
+    <div class="save-grid">
+      <img class="save-photo" src="assets/mia-smith-portrait.jpg" alt="Mia Smith, founder of Octus Estate" width="683" height="1024">
+      <div>
+        <h1>Keep my number handy.</h1>
+        <p class="lead">One tap puts my contact details in your phone, ready for the day a question comes up.</p>
+        <ul class="save-details">
+          <li><strong>Mia Smith</strong>, MBA, NSSA, FPWM</li>
+          <li><a href="tel:+13215671958">(321) 567-1958</a></li>
+          <li><a href="mailto:Estate@OctusFinancial.com">Estate@OctusFinancial.com</a></li>
+        </ul>
+        <div class="save-actions">
+          <a class="btn btn-primary" href="/mia-smith-octus-estate.vcf">Save to My Phone</a>
+          <a class="btn btn-secondary" href="https://calendly.com/octusfinancial/introduction" target="_blank" rel="noopener">Schedule a Conversation</a>
+        </div>
+        <p class="save-how">Your phone will open the card, or download it for you to open. Then choose Save or Create New Contact.</p>
+        <div class="save-qr">
+          <img src="assets/save-contact-qr-estate.png" alt="QR code that opens this page on a phone" width="132" height="132">
+          <p>On a computer? Point your phone's camera at this code.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="partials.js"></script>
+</body>
+</html>
